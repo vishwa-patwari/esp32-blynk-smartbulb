@@ -41,8 +41,8 @@
 
 // Your WiFi credentials.
 // Set password to "" for open networks.
-char ssid[] = "JioFiber-PKP";
-char pass[] = "Anni9024";
+char ssid[] = "Your WIFI Name";
+char pass[] = "WIFI password";
 
 void setup()
 {
@@ -62,3 +62,4 @@ void loop()
   
   Blynk.run();
 }
+
