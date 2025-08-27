@@ -30,9 +30,9 @@
 #define BLYNK_PRINT Serial
 #define switch1 2
 /* Fill in information from Blynk Device Info here */
-#define BLYNK_TEMPLATE_ID "TMPL357gp4zOA"
-#define BLYNK_TEMPLATE_NAME "relay led"
-#define BLYNK_AUTH_TOKEN "E8t1hK5iz2duQvowgKxeifn89nLFsUrx"
+#define BLYNK_TEMPLATE_ID "Your_Template_ID"
+#define BLYNK_TEMPLATE_NAME "Your_Template_Name"
+#define BLYNK_AUTH_TOKEN "Your_Auth_Token"
 
 
 #include <WiFi.h>
@@ -62,4 +62,5 @@ void loop()
   
   Blynk.run();
 }
+
 
